@@ -1,7 +1,7 @@
 # 로그인
 
-|메소드 |경로 |설명
-|POST |/user/signin |로그인
+| 메소드 | 경로 | 설명
+| POST | /user/signin | 로그인
 
 # 요청 헤더
 Content-Type: application/json
